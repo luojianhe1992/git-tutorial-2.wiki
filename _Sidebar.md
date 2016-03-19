@@ -1,4 +1,4 @@
 This is a sidebar
-option1
-option2
-option3
+* option1
+* option2
+* option3
